@@ -1,6 +1,6 @@
 # Currency Exchange Calculator
 
-<p><a href="https://pafuluofu.github.io/currency-exchange-calculator/"><b>&#9654; Live demo</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/pafuluofu/currency-exchange-calculator">Source</a></p>
+<p><a href="https://pafuluofu-dev.github.io/currency-exchange-calculator/"><b>&#9654; Live demo</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/pafuluofu-dev/currency-exchange-calculator">Source</a></p>
 
 ## Overview
 
